@@ -141,6 +141,15 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 47. Eine Bildunterschrift nennt nur, was das Bild zeigt.
 48. Ein Thema der Wiederholungsseite wird später aufgegriffen, nicht wörtlich wiederholt.
 
+2026-11-30, aus #531 (erste Version):
+
+49. Bei `language-task` choice ist `mistakes.answer` das Lückenwort, nicht der ganze Satz. Sonst greift keine Rückmeldung, und der Build meldet nichts.
+50. Ein Datenfeld `de` in `src/data/*.yaml` wird als Sprache gelesen; das Feld heißt deshalb `bedeutung`.
+51. Die Auswahl wird mit „●“ markiert, nicht mit „✓“. Ein Haken neben einer falschen Antwort liest sich als „richtig“.
+52. Regel- und Fehlertexte nennen nie das abgefragte Wort als Beispiel.
+53. Es werden keine Bausteine angeboten, die falsche Formen ergeben (laudā+ō).
+54. Lateinwörterbücher führen Verben unter der 1. Person Singular: „In Wörterlisten: vocāre, vocō“.
+
 ## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
@@ -157,6 +166,10 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - Ein Datensatz in `src/data/`, den nur ein Generator-Skript liest, bricht den Build (`explainer-unused-data`). Die Skills sollten sagen: Daten für eigene Skripte gehören außerhalb von `src/` (#542).
 - Skripte in TypeScript brauchen `@types/node`, das im Template fehlt (#542).
 - Die Selbsteinschätzung einer App mit einem Kapitel liegt nur unter `/einschaetzung/`; der Pfad `/<kapitel>/einschaetzung/?via=tutor` aus dem Skill ist leer (#542).
+- `language-task` `mode: table` zeigt nach einer falschen Antwort die Lösung roh in Klammern („[possum]: nicht richtig“), bei vorgegebenen Zeilen deren Wert (#531).
+- Der Knopf „Lösung“ steht in Übungen über der Rückmeldung, bei Fragen darunter (#531).
+- Die letzte Seite hat weder „Weiter“ noch „Zurück zum Start“ (#531).
+- Ein falsch formatierter `mistakes`-Eintrag bei `language-task` choice wird vom Build nicht als „greift nie“ gemeldet (#531).
 - Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
 - Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
