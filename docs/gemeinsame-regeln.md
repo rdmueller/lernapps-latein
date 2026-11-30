@@ -132,6 +132,15 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 41. `mistakes` decken ab, wie Lernende wirklich schreiben (ohne Makrons, kleingeschrieben, mit typischen Verwechslungen).
 42. Bilder lassen unten rechts einen leeren Streifen für das Lizenz-Badge.
 
+2026-11-30, aus #542 (erste Version):
+
+43. Jede Markierung eines Bilds steht in der Legende. Unten im SVG bleiben mindestens 50 px frei.
+44. „Sage“ steht für Erzählungen, „überliefert“ für Daten und Personen; beides wird beim ersten Vorkommen erklärt.
+45. Rechnen über Christi Geburt nur mit festen Zeitpunkten, nie mit Lebensalter, und mit einem Beispiel vorher. Höchstens eine Rechenaufgabe je Seite.
+46. Weder Steckbrief noch Einleitung verraten die Einstiegsaufgabe.
+47. Eine Bildunterschrift nennt nur, was das Bild zeigt.
+48. Ein Thema der Wiederholungsseite wird später aufgegriffen, nicht wörtlich wiederholt.
+
 ## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
@@ -140,11 +149,14 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - Ein Grund in `lernapps plan skip` wird bei „ Creator:“ abgeschnitten (#528).
 - Richtig/falsch zeigt bei Fehlern nur den Hinweis (#540).
 - Der Fallback aus llms.txt sollte sagen: Code-Aufgaben erst nach `init` mit `plan add` eintragen. Sonst zählt `lernapps plan` sie nicht (#540).
-- Der Check `plan-file` (`changedPlanTasks` in src/cli.ts) vergleicht den Plan wörtlich mit HEAD. Steht der Plan vor `skills --archetype` in HEAD, gilt das Ersetzen von `<archetype>` als „reworded“, und jeder Plan-Commit scheitert. Fix: `changedTasks` sollte `<archetype>` vor dem Vergleich ersetzen (#542, #529).
+- Der Check `plan-file` (`changedPlanTasks` in src/cli.ts) vergleicht den Plan wörtlich mit HEAD. Steht der Plan vor `skills --archetype` in HEAD, gilt das Ersetzen von `<archetype>` als „reworded“, und jeder Plan-Commit scheitert. Fix: `changedTasks` sollte `<archetype>` vor dem Vergleich ersetzen (#542). Für #542 hat der Mensch einmal einen Plan-Commit mit `--no-verify` als Ausnahme freigegeben.
 - Auswahllisten (language-task choice) sind nur etwa 30 px hoch und alphabetisch sortiert. Eine alte Rückmeldung bleibt stehen, bis erneut „Prüfen“ gedrückt wird (#531).
 - „Loslegen“ auf der Startseite überspringt die Wiederholungsseite. Der Link zur Wiederholung zeigt den rohen Pfad „latein/wortarten“. Der Wortblock zeigt das Genus als „(m)“ (#529).
 - `language-task` mit `mode: table` kennt keine `mistakes` pro Zelle; das Feedback von `matching` („Lies dazu nach“) nennt keine Stelle (#529).
 - Playwright im Projekt (Chromium 1255) passt nicht zum vorinstallierten Browser (1243). Eigene Skripte brauchen `executablePath` (#529).
+- Ein Datensatz in `src/data/`, den nur ein Generator-Skript liest, bricht den Build (`explainer-unused-data`). Die Skills sollten sagen: Daten für eigene Skripte gehören außerhalb von `src/` (#542).
+- Skripte in TypeScript brauchen `@types/node`, das im Template fehlt (#542).
+- Die Selbsteinschätzung einer App mit einem Kapitel liegt nur unter `/einschaetzung/`; der Pfad `/<kapitel>/einschaetzung/?via=tutor` aus dem Skill ist leer (#542).
 - Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
 - Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
