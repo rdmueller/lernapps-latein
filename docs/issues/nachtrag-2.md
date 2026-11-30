@@ -13,3 +13,10 @@ Weitere Funde aus lernapps/apps#531 (Inkrement 7-8), für lernapps/app-templates
 - [ ] **`mistakes` werden bei `form: { accents: ok }` nicht akzentneutral verglichen**: „rediunt“ trifft den Fehler „redīunt“ nicht, und umgekehrt.
 - [ ] **Variantengruppen `(a|b)` lassen sich nicht schachteln.** Übersetzungen mit Varianten der Wortstellung müssen auf `accepted` ausweichen. Die „Lösung“ listet dann alle Kombinationen als lange Liste auf.
 - [ ] **Die Rückmeldung bei Tabellen zählt Zeilen statt Lücken** („1 von 3 richtig“ bei 4 Lücken).
+
+Weitere Funde aus lernapps/apps#529 (Inkrement 7-8):
+
+Für lernapps/tooling#357:
+- [ ] **`usable-at-360px` schlug nur in der CI an** (377 px), lokal ergab derselbe Build 360 px. Lokaler Check und CI messen unterschiedlich, vermutlich wegen der Schriften.
+- [ ] **Importierte Typen für Komponenten-Props** lehnt `vue-component-props-valid` ab; die Typen müssen in der `.vue` doppelt stehen. Das steht nicht in `components.md`.
+- [ ] **Eigene Playwright-Skripte**: Bei 1280 px zeigt der Explainer die Abschnitte als Tabs; eine Komponente findet man dann nur über `#<abschnitt>`. Ein Hinweis im Skill `lernapps-learner-check` fehlt.

@@ -186,6 +186,11 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 75. Ein Platzname im Baukasten verrät die Steinart nicht, wenn gerade die Wahl der Steinart geübt wird.
 76. Ein Einstiegsdialog übersetzt nicht, was die Einstiegsfrage abfragt.
 
+77. Eine Regel nennt alle ihre Bedingungen (Mischstämme: nur bei einem Genitiv mit einer Silbe mehr; sonst patrum, mātrum).
+78. Fachbegriffe werden vor ihrem ersten Gebrauch erklärt, auch in Spaltentiteln.
+79. Eine Einstiegsaufgabe lässt sich nicht per Augenschein lösen. Ein Schild oder Rätsel vom Einstieg wird im Rückblick aufgelöst.
+80. Nach einem Merge setzt die Session kein Rebase und keinen Force-Push auf. Plan-Commits kommen auf einen neuen Branch auf main-Basis mit eigenem PR.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
