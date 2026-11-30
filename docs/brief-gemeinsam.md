@@ -4,7 +4,7 @@
 - Was du aus Issue, Karte und diesen Regeln ableiten kannst, entscheidest du selbst und markierst es mit „(guess)“.
 
 ## Vorgehen
-1. Lies `https://lernapps.net/tooling/llms.txt`. Führe im Repo-Ordner `npx --yes @lernapps/tooling init` aus und arbeite auf dem Branch `work`. Gehe mit `npx --no -- lernapps plan next` / `plan done` durch Explore → Plan → Code → Commit. Der Archetyp ist **explainer**.
+1. Lies `https://lernapps.net/tooling/llms.txt`. Führe im Repo-Ordner `npx --yes @lernapps/tooling init <repo-name>` aus, mit dem vollen Repo-Namen als App-ID (z. B. `latein-deklination`; Katalog-ID, Speicherschlüssel, Repo und URL müssen gleich heißen), und arbeite auf dem Branch `work`. Gehe mit `npx --no -- lernapps plan next` / `plan done` durch Explore → Plan → Code → Commit. Der Archetyp ist **explainer**.
 2. **Gleich nach init:** Entferne die Zeile `"Bash(npx --yes @lernapps/tooling *)"` aus `.claude/settings.json` und committe das auf `work`.
 3. Lernlandkarte: `GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/lernapps/apps /tmp/lernapps-apps` (nur lesen). Die Bausteine stehen in `map/latein.yaml`. **Die Karte bleibt unverändert**; Fragen zur Karte schickst du mir.
 4. **Erste Version = nur die Kapitel der niedrigsten Stufe** (unten markiert). Lege das Bild so an, dass spätere Kapitel daran anbauen können. Höhere Stufen kommen später als `increment/<stufe>`, aber erst nach meinem Go.
