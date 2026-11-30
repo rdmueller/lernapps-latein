@@ -162,6 +162,14 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 59. Die Fakten der Geschichte (Alter, Besitz, Verwandtschaft) werden vor jedem Übungssatz geprüft. Jede Person wird einmal mit Alter eingeführt, danach nur mit Namen.
 60. „Ersetzen an derselben Stelle“ (gleicher Fall) und „zurückzeigen aus einem neuen Satz“ (eigener Fall) werden im Text auseinandergehalten.
 
+2026-11-30, aus #543 (erste Version):
+
+61. Jede Seite ist ohne die Wiederholungsseite verständlich, denn „Loslegen“ überspringt sie. Jede Szene sagt, wer links und wer rechts steht.
+62. Jede Seite endet an dem Ort, an dem die nächste beginnt.
+63. Nie „jeder“ oder „alle“ sagen, wo es Ausnahmen gibt.
+64. Eine Lücke, deren Antwort schon in der Aufgabe steht, prüft nichts.
+65. Weder ein „Vorbild“ noch ein Werktitel werden ohne Beleg behauptet.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
