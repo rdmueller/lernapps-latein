@@ -126,6 +126,12 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 38. Erklärungen nach Zuordnung und Reihenfolge bleiben knapp, denn die 350 Wörter einer Aufgabe sind schnell erreicht.
 39. SVG-Namen haben bei 640 px Breite Schriftgröße 30, kleine Nebenfiguren mindestens 24.
 
+2026-11-30, aus #529 (erste Version):
+
+40. Ein Merke-Kasten nennt Regeln, nie das Wort einer Übung derselben Seite.
+41. `mistakes` decken ab, wie Lernende wirklich schreiben (ohne Makrons, kleingeschrieben, mit typischen Verwechslungen).
+42. Bilder lassen unten rechts einen leeren Streifen für das Lizenz-Badge.
+
 ## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
@@ -136,6 +142,9 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - Der Fallback aus llms.txt sollte sagen: Code-Aufgaben erst nach `init` mit `plan add` eintragen. Sonst zählt `lernapps plan` sie nicht (#540).
 - Der Check `plan-file` (`changedPlanTasks` in src/cli.ts) vergleicht den Plan wörtlich mit HEAD. Steht der Plan vor `skills --archetype` in HEAD, gilt das Ersetzen von `<archetype>` als „reworded“, und jeder Plan-Commit scheitert. Fix: `changedTasks` sollte `<archetype>` vor dem Vergleich ersetzen (#542, #529).
 - Auswahllisten (language-task choice) sind nur etwa 30 px hoch und alphabetisch sortiert. Eine alte Rückmeldung bleibt stehen, bis erneut „Prüfen“ gedrückt wird (#531).
+- „Loslegen“ auf der Startseite überspringt die Wiederholungsseite. Der Link zur Wiederholung zeigt den rohen Pfad „latein/wortarten“. Der Wortblock zeigt das Genus als „(m)“ (#529).
+- `language-task` mit `mode: table` kennt keine `mistakes` pro Zelle; das Feedback von `matching` („Lies dazu nach“) nennt keine Stelle (#529).
+- Playwright im Projekt (Chromium 1255) passt nicht zum vorinstallierten Browser (1243). Eigene Skripte brauchen `executablePath` (#529).
 - Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
 - Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
