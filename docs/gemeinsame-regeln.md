@@ -150,6 +150,12 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 53. Es werden keine Bausteine angeboten, die falsche Formen ergeben (laudā+ō).
 54. Lateinwörterbücher führen Verben unter der 1. Person Singular: „In Wörterlisten: vocāre, vocō“.
 
+2026-11-30, aus #530 und #543 (Musterseiten):
+
+55. Jeder lateinische Satz wird auf Kongruenz von Subjekt und Prädikat geprüft. Ein Neutrum Plural als Subjekt verlangt das Prädikat im Plural. Der Fachprüfer bekommt das als eigenen Prüfpunkt.
+56. Eine Zuordnungs- oder Zeigeraufgabe darf sich nicht über bloßen Vergleich von Buchstaben oder Klang lösen lassen. Dagegen helfen Sätze mit anderem Fall und Störwörter mit gleicher Endung.
+57. Mehrdeutige Formen wie *nostrum*, *nostrī* oder *ea* werden mit allen Möglichkeiten behandelt, nie als „heißt nicht X, sondern Y“.
+
 ## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
