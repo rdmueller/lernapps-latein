@@ -45,7 +45,7 @@ Recherche und Plan, Musterseite, Veröffentlichen (PR grün), danach je Inkremen
 ## Rechte
 
 - Sessions pushen nur auf `work` und `increment/*` (`.claude/settings.json` auf `main`) und öffnen PRs nach `main`.
-- **Der Orchestrator führt `init` vor dem Start der Session aus** (`npx --yes @lernapps/tooling init latein-<name>` auf `work`, npx-Zeile entfernen, pushen). Der Auto-Mode der Sessions lehnt `init` trotz Allow-Regel ab (#528, #540, #541, #529, #542). Die Session beginnt mit `git checkout -B work origin/work` und `npm install`.
+- **Der Orchestrator führt `init` vor dem Start der Session aus** (`npx --yes @lernapps/tooling init latein-<name>` auf `work`, npx-Zeile entfernen, pushen). Der Auto-Mode der Sessions lehnt `init` trotz Allow-Regel ab (#528, #540, #541, #529, #542). Die Session beginnt mit `git checkout -B work origin/work` und `npm install`. Vor dem Commit führt der Orchestrator auch `npm install` und `npx --no -- lernapps skills --archetype explainer` aus. Sonst steht der Plan mit `<archetype>`-Platzhaltern in HEAD, und der Check `plan-file` lehnt danach jeden Plan-Commit ab (#542).
 - `init` bekommt immer den Repo-Namen als App-ID: `npx --yes @lernapps/tooling init latein-<name>`. Katalog-ID, Speicherschlüssel (`lernapps:latein-<name>:…`), Repo und URL müssen gleich heißen, sonst scheitert die Listing-Regel `own-data-only` (#540, #541).
 - Direkt nach `npx --yes @lernapps/tooling init` entfernt die Session die Zeile `"Bash(npx --yes @lernapps/tooling *)"` aus `.claude/settings.json` und committet das auf `work`. Danach läuft nur noch `npx --no -- lernapps …`, also ohne Download. Ein Update (`npx --yes @lernapps/tooling@latest update`) gibt der Mensch einzeln frei.
 - Über den Merge entscheidet der Mensch. Den Katalogeintrag in lernapps/apps stellt der Orchestrator über den Fork `rdmueller/lernapps-apps`.
@@ -134,6 +134,7 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - Ein Grund in `lernapps plan skip` wird bei „ Creator:“ abgeschnitten (#528).
 - Richtig/falsch zeigt bei Fehlern nur den Hinweis (#540).
 - Der Fallback aus llms.txt sollte sagen: Code-Aufgaben erst nach `init` mit `plan add` eintragen. Sonst zählt `lernapps plan` sie nicht (#540).
+- Der Check `plan-file` (`changedPlanTasks` in src/cli.ts) vergleicht den Plan wörtlich mit HEAD. Steht der Plan vor `skills --archetype` in HEAD, gilt das Ersetzen von `<archetype>` als „reworded“, und jeder Plan-Commit scheitert. Fix: `changedTasks` sollte `<archetype>` vor dem Vergleich ersetzen (#542, #529).
 - Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
 - Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
