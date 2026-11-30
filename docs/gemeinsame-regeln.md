@@ -156,6 +156,12 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 56. Eine Zuordnungs- oder Zeigeraufgabe darf sich nicht über bloßen Vergleich von Buchstaben oder Klang lösen lassen. Dagegen helfen Sätze mit anderem Fall und Störwörter mit gleicher Endung.
 57. Mehrdeutige Formen wie *nostrum*, *nostrī* oder *ea* werden mit allen Möglichkeiten behandelt, nie als „heißt nicht X, sondern Y“.
 
+2026-11-30, aus #530 (erste Version):
+
+58. Eine Zeigeraufgabe hat keinen Einheitstrick pro Seite: Sätze werden gemischt, das Subjekt steht mal im ersten, mal im zweiten Satz.
+59. Die Fakten der Geschichte (Alter, Besitz, Verwandtschaft) werden vor jedem Übungssatz geprüft. Jede Person wird einmal mit Alter eingeführt, danach nur mit Namen.
+60. „Ersetzen an derselben Stelle“ (gleicher Fall) und „zurückzeigen aus einem neuen Satz“ (eigener Fall) werden im Text auseinandergehalten.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
