@@ -7,3 +7,9 @@ Nachtrag für lernapps/app-templates#262 (Kommentar), gesammelt aus den Inkremen
 Nachtrag für lernapps/tooling#357 (Kommentar):
 
 - [ ] **`lernapps update` ersetzt `.claude/skills/*` durch Symlinks auf `.agents/skills/*`** (lernapps/apps#528, #529, #531). Der Diff wächst dadurch um rund 4 000 Zeilen, inhaltlich ändert sich nichts. Ein Hinweis in der Ausgabe von `update` würde Rückfragen sparen.
+
+Weitere Funde aus lernapps/apps#531 (Inkrement 7-8), für lernapps/app-templates#262:
+
+- [ ] **`mistakes` werden bei `form: { accents: ok }` nicht akzentneutral verglichen**: „rediunt“ trifft den Fehler „redīunt“ nicht, und umgekehrt.
+- [ ] **Variantengruppen `(a|b)` lassen sich nicht schachteln.** Übersetzungen mit Varianten der Wortstellung müssen auf `accepted` ausweichen. Die „Lösung“ listet dann alle Kombinationen als lange Liste auf.
+- [ ] **Die Rückmeldung bei Tabellen zählt Zeilen statt Lücken** („1 von 3 richtig“ bei 4 Lücken).

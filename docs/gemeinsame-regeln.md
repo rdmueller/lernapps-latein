@@ -181,6 +181,11 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 71. Weder Abschnittsüberschriften noch Notizen im Vokabelblock verraten eine Antwort.
 72. Formen, die noch nicht gelernt sind (etwa ein Ablativ), werden in Übungen glossiert (*gladiō*: mit dem Schwert).
 
+73. Fehlermeldungen (`mistakes`) in Aufgaben mit `accents: ok` stehen ohne Makron. Die Laufzeit vergleicht sie nicht akzentneutral.
+74. Keine Tabellen-Übung direkt unter derselben gedruckten Tabelle. Die Übung fragt eine andere Zeit oder ein anderes Wort ab.
+75. Ein Platzname im Baukasten verrät die Steinart nicht, wenn gerade die Wahl der Steinart geübt wird.
+76. Ein Einstiegsdialog übersetzt nicht, was die Einstiegsfrage abfragt.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
