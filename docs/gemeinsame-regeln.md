@@ -107,6 +107,8 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - Die Optionen werden nicht gemischt (#540).
 - Die Auswahlliste des KI-Tutors ist bei 360 px möglicherweise 373 px breit (#540, noch nicht bestätigt).
 - Ein Grund in `lernapps plan skip` wird bei „ Creator:“ abgeschnitten (#528).
+- Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
+- Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
 
 ## Katalog
