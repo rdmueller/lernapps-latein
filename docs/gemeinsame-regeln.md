@@ -135,6 +135,7 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - Richtig/falsch zeigt bei Fehlern nur den Hinweis (#540).
 - Der Fallback aus llms.txt sollte sagen: Code-Aufgaben erst nach `init` mit `plan add` eintragen. Sonst zählt `lernapps plan` sie nicht (#540).
 - Der Check `plan-file` (`changedPlanTasks` in src/cli.ts) vergleicht den Plan wörtlich mit HEAD. Steht der Plan vor `skills --archetype` in HEAD, gilt das Ersetzen von `<archetype>` als „reworded“, und jeder Plan-Commit scheitert. Fix: `changedTasks` sollte `<archetype>` vor dem Vergleich ersetzen (#542, #529).
+- Auswahllisten (language-task choice) sind nur etwa 30 px hoch und alphabetisch sortiert. Eine alte Rückmeldung bleibt stehen, bis erneut „Prüfen“ gedrückt wird (#531).
 - Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
 - Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
