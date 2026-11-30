@@ -72,7 +72,29 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 
 ## Gelernte Regeln
 
-- 2026-11-30 (#528, Musterseite): keine Sternchen in Übungsfeldern; Übungswörter ≠ Erklärwörter; kurze rechte Seiten bei Zuordnungen. Zuordnungs- und Reihenfolge-Aufgaben melden bei Fehlern nur „n von m richtig“; diese Grenze liegt in der Laufzeit und lässt sich in der App nicht ändern.
+2026-11-30, aus #528 (erste Version):
+
+1. Übungsfelder (Frage, Option, info, explanation, Paare, cue) zeigen kein Markdown. Lateinische Wörter stehen dort ohne Sternchen.
+2. Übungswörter sind andere Wörter als die Beispiele der Erklärung und stehen ungetrennt. Sonst blättern die Lernenden nur zurück.
+3. Die rechten Seiten einer `matching`-Aufgabe haben höchstens etwa 35 Zeichen, denn die Auswahllisten schneiden bei 360 px ab.
+4. Betonungs-Schreibaufgaben nutzen `form: { case: ok, punctuation: ok }`.
+5. Ist eine falsche Option der Einstiegsfrage später „auch richtig“ (zum Beispiel die Schulaussprache), sagt das `info` es sofort.
+6. Tabellen haben bei 360 px höchstens 2 Spalten, wenn die erste ein langes Fachwort enthält. Das Fachwort steht dann fett vor einem Doppelpunkt in derselben Zelle.
+7. Jedes Wort einer Auswahl- oder Lückenaufgabe steht vorher mit Bedeutung auf der Seite, im `vocabulary`-Block „Wörter für die Übungen“.
+8. Kein Bild zeigt die Lösung einer Übung auf derselben Seite.
+9. Lautgesetze sind historisch formuliert („in alter Zeit wurde s zu r“), nie als heute gültige Regel.
+10. Verwandte Wörter dürfen verschiedene Längen haben (dux/dūcere). Die Länge ist nie ein Kriterium für Verwandtschaft.
+11. Aufgaben verwenden nur eindeutige Wörter. Bei Zuordnungen zu Regelfällen passt jedes Wort nur zu einem Fall (deus statt Rōma).
+12. Jedes lateinische Wort hat in der ganzen App eine Bedeutung (capere „fassen, nehmen“).
+13. Muta cum liquida bleibt eine Randnotiz. Wörter mit Muta cum liquida stehen in keiner Übung, auch nicht fenestra (-str-).
+14. Prozess: Der Grund in `lernapps plan skip "<Grund>"` darf „Creator:“ nicht enthalten, weil das Tooling dort abschneidet.
+15. Prozess: Lernenden-Check und Fachprüfer fanden kaum dieselben Fehler. Beide sind als getrennte Sub-Agents nötig.
+16. SVG-Bilder: Die Schrift hat bei 640 px Breite mindestens Größe 24. Die Legende steht unten links, denn unten rechts liegt das Lizenz-Badge.
+17. Zuordnungs- und Reihenfolge-Aufgaben melden bei Fehlern nur „n von m richtig“. Diese Grenze liegt in der Laufzeit und lässt sich in der App nicht ändern.
+
+## Katalog
+
+- `grades` folgt dem Lernjahr: Latein als 2. Fremdsprache beginnt in Bayern in Klasse 6, in Hessen und NRW in Klasse 7. Stufe 5-6 (Lernjahr 1–2) wird so zu `[6, 7, 8]`.
 
 ## Offene Fragen zur Karte (für das Issue `map-review`)
 
