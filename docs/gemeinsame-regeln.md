@@ -1,0 +1,79 @@
+# Gemeinsame Regeln: Latein-Explainer (Epic lernapps/apps#545)
+
+Diese Regeln gelten für alle 15 Latein-Sessions. Später gelernte Regeln stehen unten mit Datum. Der Orchestrator schickt sie einmal an alle laufenden Sessions.
+
+## Zuschnitt
+
+- Ein Issue, ein Repo, eine Session. Die Repos heißen `rdmueller/latein-<name>`, siehe Tabelle unten.
+- Die erste Version enthält nur die Kapitel der niedrigsten Stufe des Explainers. Jede höhere Stufe folgt als eigenes Inkrement auf dem Branch `increment/<stufe>` mit eigenem PR. Ein Inkrement beginnt erst nach dem Go des Orchestrators.
+- Jede Seite behandelt einen Baustein. Die Reihenfolge folgt den `requires` in `map/latein.yaml`.
+- Die Lernlandkarte bleibt unverändert. Fragen zur Karte gehen an den Orchestrator.
+- Ein Kapitel, das Bausteine anderer Explainer braucht, beginnt mit einer Wiederholungsseite (`recap: [latein/<id>, …]`).
+
+## Sprache und Schreibweisen
+
+- **Aussprache:** Die App nutzt die klassisch-restituierte Aussprache: c und ch immer wie k, ae wie „ai“, oe wie „oi“, v wie deutsches w, qu wie kw. Die traditionelle Schulaussprache (c vor e/i/ae/oe wie „z“, ae wie „ä“) wird einmal neutral als ebenfalls richtig genannt.
+- **Makrons:** Alle lateinischen Wörter und Beispiele tragen Längenzeichen. Schreibaufgaben verlangen keine Makrons (`accents: ok`), und der Aufgabentext sagt das. Wo nur die Länge entscheidet, wählen die Lernenden eine Antwort, statt sie zu tippen.
+- **Lateinische Wörter:** Jedes Lemma wird mit seinen Längen in Wiktionary oder einem Schulwörterbuch geprüft. Wortfamilien stimmen etymologisch; Herleitungen nach bloßem Wortklang (porta/portāre) sind ausgeschlossen.
+- **Begriffe:** Die Begriffe des Issues gelten (Leitidee, Bild, Kapiteltitel). Fachbegriffe stehen deutsch mit lateinischem Namen in Klammern, wo Schulbücher ihn nutzen (Ablativ, Paenultima).
+
+## Aufgaben und Rückmeldungen
+
+- Jede Seite: zuerst eine kleine Aufgabe zum Einstieg, dann die Erklärung mit dem wachsenden Bild des Explainers, dann mindestens 4 Übungen von leicht nach schwer in wechselnder Mischung.
+- Jede falsche Antwort nennt die Regel. Typische Fehler bekommen eine eigene Rückmeldung.
+- Übungswörter sind andere Wörter als die Beispiele der Erklärung.
+- Keine Sternchen in Übungsfeldern, denn sie zeigen kein Markdown.
+- Bei Zuordnungen bleibt die rechte Seite kurz, damit bei 360 px nichts abgeschnitten wird.
+
+## Quellen
+
+- `map/latein.yaml` mit den Lehrplänen, die dort genannt sind (HE, BY, NW, KC Hessen).
+- Wiktionary (de/en) und Wikipedia für Längen, Etymologie und Grammatikbegriffe.
+- Keine Texte aus Lehrwerken übernehmen. Originaltexte (Phaedrus, Caesar, Ovid, Martial) sind gemeinfrei und dürfen zitiert werden.
+
+## Prüfen
+
+- Jede Session prüft mit zwei eigenen Sub-Agents: einem in der Rolle der Lernenden und einem fachlichen Prüfer in der Rolle einer Latein-Lehrkraft. Der fachliche Prüfer kontrolliert Längen, Betonung, Formen, Etymologie und Rückmeldetexte.
+- Die Musterseite ist ein Tor: erst eine Seite fertig bauen und prüfen, dann den Checkpoint beim Orchestrator, dann die übrigen Seiten.
+- `npx --no -- lernapps check` muss grün sein. Dazu kommt eine Sichtprüfung bei 360 px.
+
+## Checkpoints beim Orchestrator
+
+Recherche und Plan, Musterseite, Veröffentlichen (PR grün), danach je Inkrement.
+
+## Rechte
+
+- Sessions pushen nur auf `work` und `increment/*` (`.claude/settings.json` auf `main`) und öffnen PRs nach `main`.
+- Über den Merge entscheidet der Mensch. Den Katalogeintrag in lernapps/apps stellt der Orchestrator über den Fork `rdmueller/lernapps-apps`.
+- Katalogeintrag: `creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }`, `source: https://github.com/rdmueller/latein-<name>`, `url: https://rdmueller.github.io/latein-<name>/`.
+
+## Repos und Reihenfolge
+
+| Schicht | Issue | Repo | Stufen |
+|---|---|---|---|
+| 1 | #528 Wortbaum | latein-wortbaum | 5-6, 7-8, 9-10 |
+| 1 | #540 Familie in Rom | latein-familie-in-rom | 5-6, 7-8, 9-10 |
+| 1 | #541 Götter und Helden | latein-goetter-helden | 5-6, 7-8 |
+| 2 | #529 Deklinationsbaukasten | latein-deklination | 5-6, 7-8, 9-10 |
+| 2 | #531 Konjugationsbaukasten | latein-konjugation (Repo fehlt noch) | 5-6, 7-8, 9-10 |
+| 2 | #542 Roms Weg | latein-roms-weg | 5-6, 7-8, 9-10 |
+| 3 | #543 Spurensuche | latein-spurensuche | 5-6, 7-8, 9-10 |
+| 3 | #530 Pronomen | latein-pronomen | 5-6, 7-8 |
+| 4 | #532 Sätze bauen | latein-saetze | 5-6, 7-8 |
+| 5 | #533 Was die Fälle leisten | latein-faelle | 5-6, 7-8 |
+| 6 | #534 Satz im Satz | latein-satz-im-satz | 5-6, 7-8, 9-10 |
+| 7 | #535 Passiv | latein-passiv | 9-10 |
+| 7 | #537 Übersetzungsweg | latein-uebersetzen | 5-6, 7-8, 9-10 |
+| 8 | #536 Konjunktiv | latein-konjunktiv | 9-10 |
+| 8 | #538 Wirkungs-Lupe | latein-literatur | 7-8, 9-10 |
+
+Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.md`). Eine Schicht setzt nur Explainer früherer Schichten voraus.
+
+## Gelernte Regeln
+
+- 2026-11-30 (#528, Musterseite): keine Sternchen in Übungsfeldern; Übungswörter ≠ Erklärwörter; kurze rechte Seiten bei Zuordnungen. Zuordnungs- und Reihenfolge-Aufgaben melden bei Fehlern nur „n von m richtig“; diese Grenze liegt in der Laufzeit und lässt sich in der App nicht ändern.
+
+## Offene Fragen zur Karte (für das Issue `map-review`)
+
+- `vokabeln-lernen` nennt Genitiv, Genus und Stammformen als Lernangaben, hat aber keine `requires` aus der Formenlehre.
+- Passiv (`passiv-praesensstamm`, `passiv-perfektstamm`) und Konjunktiv stehen in 9-10, `ablativus-absolutus` aber in 7-8. Der Ablativus absolutus mit PPP setzt passivische Bedeutung voraus.
