@@ -20,3 +20,13 @@ Für lernapps/tooling#357:
 - [ ] **`usable-at-360px` schlug nur in der CI an** (377 px), lokal ergab derselbe Build 360 px. Lokaler Check und CI messen unterschiedlich, vermutlich wegen der Schriften.
 - [ ] **Importierte Typen für Komponenten-Props** lehnt `vue-component-props-valid` ab; die Typen müssen in der `.vue` doppelt stehen. Das steht nicht in `components.md`.
 - [ ] **Eigene Playwright-Skripte**: Bei 1280 px zeigt der Explainer die Abschnitte als Tabs; eine Komponente findet man dann nur über `#<abschnitt>`. Ein Hinweis im Skill `lernapps-learner-check` fehlt.
+
+Weitere Funde aus lernapps/apps#532 (Sätze):
+
+Für lernapps/tooling#357:
+- [ ] **Die Tutor-Seite eines Latein-Explainers** nennt Wörter aus der Mathematik („Rechne nichts selbst aus“, „rechnen-anschaulich“).
+- [ ] **`lernapps screenshots`** erfasst Vue-Anzeigebausteine nicht als Figuren. Bei 1280 px sind spätere Abschnitte im schrittweisen Modus unsichtbar, Screenshots einzelner Elemente laufen dort in einen Timeout.
+
+Für lernapps/app-templates#262:
+- [ ] **`language-task` mode `choice` verlangt `source`.** Ein `cue` wie „rīdēre (lachen)“ wäre der passende Einstieg und würde die Lösung nicht verraten.
+- [ ] **Wortstellung bei Übersetzungen ins Deutsche:** Weil sich Variantengruppen nicht schachteln lassen, braucht `to-source` lange `accepted`-Listen. Ein Schalter „Satzglieder dürfen umgestellt werden“ wäre hilfreich.

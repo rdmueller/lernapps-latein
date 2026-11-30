@@ -191,6 +191,13 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 79. Eine Einstiegsaufgabe lässt sich nicht per Augenschein lösen. Ein Schild oder Rätsel vom Einstieg wird im Rückblick aufgelöst.
 80. Nach einem Merge setzt die Session kein Rebase und keinen Force-Push auf. Plan-Commits kommen auf einen neuen Branch auf main-Basis mit eigenem PR.
 
+81. Eine Meldung wie „Schau noch einmal auf X“ endet mit der Frage, nicht mit dem Namen der Rolle. Sonst steht die Lösung da.
+82. Vor jedem Satz wird auch die Genitiv-Lesart geprüft. Formen auf -ī/-ae können Gen. Sg. oder Nom. Pl. sein und machen ganze Sätze doppeldeutig.
+83. Regeln der Stufe 5-6 sind so formuliert, dass spätere Kapitel ihnen nicht widersprechen („meist“, „in diesem Kapitel“).
+84. Positionsmuster werden über die ganze App geprüft (Stelle der richtigen Option, Stellung von Prädikat und Attribut), nicht nur pro Seite.
+85. In Anreden steht der Vokativ (Tite!), oder die angeredete Person hat einen Namen auf -a.
+86. Während ein Prüfer läuft, wird das Build nicht getauscht. Korrekturen werden erst nach seinem Bericht committet.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
