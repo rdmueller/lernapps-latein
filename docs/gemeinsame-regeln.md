@@ -196,6 +196,9 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 
 ## Katalog
 
+- Inkremente: Stufe 7-8 (Lernjahr 3) ergibt `grades: [6, 7, 8, 9]`, Stufe 9-10 (Lernjahr 4) ergänzt Klasse 10. Der Eintrag bekommt den neuen `commit` und eine erweiterte `summary`.
+- Inkremente laufen auf `increment/<stufe>` ab `origin/main` mit `lernapps plan new` und eigenem PR.
+
 - `grades` folgt dem Lernjahr: Latein als 2. Fremdsprache beginnt in Bayern in Klasse 6, in Hessen und NRW in Klasse 7. Stufe 5-6 (Lernjahr 1–2) wird so zu `[6, 7, 8]`.
 
 ## Fragen zur Karte (eingereicht in lernapps/apps#679, 30.11.2026)
