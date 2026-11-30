@@ -15,6 +15,7 @@ Diese Regeln gelten für alle 15 Latein-Sessions. Später gelernte Regeln stehen
 - **Aussprache:** Die App nutzt die klassisch-restituierte Aussprache: c und ch immer wie k, ae wie „ai“, oe wie „oi“, v wie deutsches w, qu wie kw. Die traditionelle Schulaussprache (c vor e/i/ae/oe wie „z“, ae wie „ä“) wird einmal neutral als ebenfalls richtig genannt.
 - **Makrons:** Alle lateinischen Wörter und Beispiele tragen Längenzeichen. Schreibaufgaben verlangen keine Makrons (`accents: ok`), und der Aufgabentext sagt das. Wo nur die Länge entscheidet, wählen die Lernenden eine Antwort, statt sie zu tippen.
 - **Lateinische Wörter:** Jedes Lemma wird mit seinen Längen in Wiktionary oder einem Schulwörterbuch geprüft. Wortfamilien stimmen etymologisch; Herleitungen nach bloßem Wortklang (porta/portāre) sind ausgeschlossen.
+- **Namen:** Im deutschen Fließtext stehen römische Götter- und Personennamen in deutscher Form (Jupiter, Juno, Neptun, Mars, Merkur, Romulus). In serifenloser Schrift liest man „Iuppiter“ sonst als „luppiter“. Die lateinische Form mit Makrons steht nur dort, wo ausdrücklich Latein gezeigt wird: im `vocabulary`-Block und in Aufgaben, die den lateinischen Namen abfragen. Bei Namen mit I- am Anfang sagt die Seite einmal, dass das I wie J klingt. Griechische Namen stehen in der üblichen deutschen Schreibung ohne Makrons (Zeus, Athene, Odysseus, Hektor). Der deutsche Text schreibt „Troja“.
 - **Begriffe:** Die Begriffe des Issues gelten (Leitidee, Bild, Kapiteltitel). Fachbegriffe stehen deutsch mit lateinischem Namen in Klammern, wo Schulbücher ihn nutzen (Ablativ, Paenultima).
 
 ## Aufgaben und Rückmeldungen
@@ -91,6 +92,22 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 15. Prozess: Lernenden-Check und Fachprüfer fanden kaum dieselben Fehler. Beide sind als getrennte Sub-Agents nötig.
 16. SVG-Bilder: Die Schrift hat bei 640 px Breite mindestens Größe 24. Die Legende steht unten links, denn unten rechts liegt das Lizenz-Badge.
 17. Zuordnungs- und Reihenfolge-Aufgaben melden bei Fehlern nur „n von m richtig“. Diese Grenze liegt in der Laufzeit und lässt sich in der App nicht ändern.
+
+2026-11-30, aus #540 und #541 (Musterseiten und Pläne):
+
+18. Die Laufzeit mischt die Optionen nicht. Die richtige Option steht nicht immer an derselben Stelle.
+19. Erfundene Figuren werden auf der Startseite und auf Seite 1 als erfunden benannt („Die Familie ist erfunden. Was sie erlebt, gab es so in Rom.“).
+20. Fakten gelten für die gewählte Zeit (#540: 110 n. Chr.). Republikanische Einrichtungen werden nicht in die Kaiserzeit übertragen.
+21. Mythen gelten als Sage. Daten wie 753 v. Chr. stehen als römische Überlieferung da.
+22. Klasse 6: keine Zahlen, die die Lernenden nicht prüfen können (Studien, Prozente), und kein Heiratsalter.
+
+## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
+
+- Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
+- Die Optionen werden nicht gemischt (#540).
+- Die Auswahlliste des KI-Tutors ist bei 360 px möglicherweise 373 px breit (#540, noch nicht bestätigt).
+- Ein Grund in `lernapps plan skip` wird bei „ Creator:“ abgeschnitten (#528).
+- Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
 
 ## Katalog
 
