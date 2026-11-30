@@ -170,6 +170,11 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 64. Eine Lücke, deren Antwort schon in der Aufgabe steht, prüft nichts.
 65. Weder ein „Vorbild“ noch ein Werktitel werden ohne Beleg behauptet.
 
+2026-11-30, aus den Inkrementen:
+
+66. „Präsens = Perfekt“ gilt nur bei Verben der konsonantischen Konjugation ohne Stammveränderung (dēfendit, ascendit). *respondēre* ist e-Konjugation: Das Präsens heißt *respondet*. Bei jedem solchen Beispiel wird die Konjugationsklasse geprüft.
+67. Nominativ und Akkusativ sind gleich bei Neutra und bei den -ēs-Pluralen der 3. Deklination. Ein Satz mit zwei solchen Formen ist mehrdeutig („Mīlitēs hostēs petunt“) und wird ersetzt.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
