@@ -184,7 +184,7 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 
 - `grades` folgt dem Lernjahr: Latein als 2. Fremdsprache beginnt in Bayern in Klasse 6, in Hessen und NRW in Klasse 7. Stufe 5-6 (Lernjahr 1–2) wird so zu `[6, 7, 8]`.
 
-## Offene Fragen zur Karte (für das Issue `map-review`)
+## Fragen zur Karte (eingereicht in lernapps/apps#679, 30.11.2026)
 
 - `vokabeln-lernen` nennt Genitiv, Genus und Stammformen als Lernangaben, hat aber keine `requires` aus der Formenlehre.
 - Passiv (`passiv-praesensstamm`, `passiv-perfektstamm`) und Konjunktiv stehen in 9-10, `ablativus-absolutus` aber in 7-8. Der Ablativus absolutus mit PPP setzt passivische Bedeutung voraus.
