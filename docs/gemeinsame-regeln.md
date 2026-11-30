@@ -156,7 +156,7 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 56. Eine Zuordnungs- oder Zeigeraufgabe darf sich nicht über bloßen Vergleich von Buchstaben oder Klang lösen lassen. Dagegen helfen Sätze mit anderem Fall und Störwörter mit gleicher Endung.
 57. Mehrdeutige Formen wie *nostrum*, *nostrī* oder *ea* werden mit allen Möglichkeiten behandelt, nie als „heißt nicht X, sondern Y“.
 
-## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
+## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
 - Die Optionen werden nicht gemischt (#540).
