@@ -101,12 +101,25 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 21. Mythen gelten als Sage. Daten wie 753 v. Chr. stehen als römische Überlieferung da.
 22. Klasse 6: keine Zahlen, die die Lernenden nicht prüfen können (Studien, Prozente), und kein Heiratsalter.
 
+2026-11-30, aus #540 (erste Version):
+
+23. Text oder Bildunterschrift erklären jede Form und Farbe eines Plans.
+24. Planaufgaben fragen nach der Aufgabe eines Orts, nicht nach seiner Form.
+25. Wortschatz Klasse 6: keine Wörter wie „Versammlungen“, „Amtssitz“, „Staatsoberhaupt“. Fachwörter wie „Senator“ oder „Stände“ werden beim ersten Vorkommen erklärt.
+26. Der Wortblock widerspricht keiner Aufgabe.
+27. Kaiserzeit statt Republik: das Forum ohne Großhandel und Volksversammlung, die Ehe ohne Gewalt des Mannes (sine manu).
+28. Eine Geschichte verspricht nur, was eine Seite einlöst. Eine Figur ist zur selben Zeit an einem Ort. Es gibt keine Verweise auf Kapitel, die noch nicht existieren.
+29. Unten rechts im SVG liegt das Lizenz-Badge: Dort stehen weder Legende noch Punkte noch Figuren.
+30. Prozess: Plan-Aufgaben nur mit `lernapps plan add` oder `plan skip` ändern, nie von Hand. Der Brief an den Lernenden-Prüfer sagt, dass die Lösung unter dem Feedback erscheint.
+
 ## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
 - Die Optionen werden nicht gemischt (#540).
 - Die Auswahlliste des KI-Tutors ist bei 360 px möglicherweise 373 px breit (#540, noch nicht bestätigt).
 - Ein Grund in `lernapps plan skip` wird bei „ Creator:“ abgeschnitten (#528).
+- Richtig/falsch zeigt bei Fehlern nur den Hinweis (#540).
+- Der Fallback aus llms.txt sollte sagen: Code-Aufgaben erst nach `init` mit `plan add` eintragen. Sonst zählt `lernapps plan` sie nicht (#540).
 - Der Button „Sonderzeichen“ erscheint auch bei `accents: ok` (#541).
 - Wer vor `init` den Fallback aus llms.txt nutzt, bekommt durch `lernapps skills` die Explainer-Abschnitte doppelt in den Plan. `plan` hakt keine frühere Phase ab (#541).
 - Der Auto-Mode blockt `npx --yes @lernapps/tooling init` trotz Erlaubnis in `.claude/settings.json`. Die Freigabe muss in jeder Session einzeln geschehen (#528, #540, #541).
