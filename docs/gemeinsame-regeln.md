@@ -175,6 +175,12 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 66. „Präsens = Perfekt“ gilt nur bei Verben der konsonantischen Konjugation ohne Stammveränderung (dēfendit, ascendit). *respondēre* ist e-Konjugation: Das Präsens heißt *respondet*. Bei jedem solchen Beispiel wird die Konjugationsklasse geprüft.
 67. Nominativ und Akkusativ sind gleich bei Neutra und bei den -ēs-Pluralen der 3. Deklination. Ein Satz mit zwei solchen Formen ist mehrdeutig („Mīlitēs hostēs petunt“) und wird ersetzt.
 
+68. Ein lateinischer Satz hat genau eine Lesart, auch bei der Bedeutung des Verbs.
+69. Ablenker sind auch im Deutschen falsch. Ein Ablenker, der einen sinnvollen deutschen Satz ergibt, ist eine zweite richtige Antwort.
+70. Schreibaufgaben akzeptieren alle gleichwertigen deutschen Übersetzungen, vor allem die aus dem Vokabelblock.
+71. Weder Abschnittsüberschriften noch Notizen im Vokabelblock verraten eine Antwort.
+72. Formen, die noch nicht gelernt sind (etwa ein Ablativ), werden in Übungen glossiert (*gladiō*: mit dem Schwert).
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
