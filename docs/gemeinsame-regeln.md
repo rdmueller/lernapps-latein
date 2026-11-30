@@ -44,6 +44,7 @@ Recherche und Plan, Musterseite, Veröffentlichen (PR grün), danach je Inkremen
 ## Rechte
 
 - Sessions pushen nur auf `work` und `increment/*` (`.claude/settings.json` auf `main`) und öffnen PRs nach `main`.
+- Direkt nach `npx --yes @lernapps/tooling init` entfernt die Session die Zeile `"Bash(npx --yes @lernapps/tooling *)"` aus `.claude/settings.json` und committet das auf `work`. Danach läuft nur noch `npx --no -- lernapps …`, also ohne Download. Ein Update (`npx --yes @lernapps/tooling@latest update`) gibt der Mensch einzeln frei.
 - Über den Merge entscheidet der Mensch. Den Katalogeintrag in lernapps/apps stellt der Orchestrator über den Fork `rdmueller/lernapps-apps`.
 - Katalogeintrag: `creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }`, `source: https://github.com/rdmueller/latein-<name>`, `url: https://rdmueller.github.io/latein-<name>/`.
 
