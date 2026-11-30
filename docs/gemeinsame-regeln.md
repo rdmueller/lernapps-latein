@@ -112,6 +112,18 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 29. Unten rechts im SVG liegt das Lizenz-Badge: Dort stehen weder Legende noch Punkte noch Figuren.
 30. Prozess: Plan-Aufgaben nur mit `lernapps plan add` oder `plan skip` ändern, nie von Hand. Der Brief an den Lernenden-Prüfer sagt, dass die Lösung unter dem Feedback erscheint.
 
+2026-11-30, aus #541 (erste Version):
+
+31. Ein Bild darf eine Übung weder lösen noch widerlegen. Was Bilder zeigen (Reiserouten, Personen im Gemälde), wird nicht abgefragt.
+32. Kennzeichen (Attribute) nennt ein Textblock direkt nach dem Bild. Die Übung verbindet Bild und Tabelle, statt aus der Tabelle abschreiben zu lassen.
+33. Aussprachehinweise stehen nicht im `note` des Vokabelblocks, sonst verraten sie beim Abdecken das Wort. Sie stehen als Text davor.
+34. `true-false` braucht einen `hint`. Schreibaufgaben brauchen `mistakes` für typische Verwechslungen.
+35. Nie „X ist der griechische Y“, sondern „Y heißt bei den Römern X“.
+36. Ein Bild, das wächst, zeigt keinen Anachronismus: „Latium“ vor der Gründung, „Rom“ erst auf der Romulus-Seite.
+37. Jede Person, jeder Ort und jeder Begriff wird dort eingeführt, wo er zuerst vorkommt, auch in Bildunterschriften und Rückmeldungen.
+38. Erklärungen nach Zuordnung und Reihenfolge bleiben knapp, denn die 350 Wörter einer Aufgabe sind schnell erreicht.
+39. SVG-Namen haben bei 640 px Breite Schriftgröße 30, kleine Nebenfiguren mindestens 24.
+
 ## Funde an Tooling und Laufzeit (einmal als Issue erfassen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
