@@ -10,10 +10,16 @@ Für lernapps/tooling#357:
 - [ ] **Der Pre-Commit-Hook baut `dist/` neu** und tauscht so das Build unter einem laufenden Prüfer (Playwright) aus. Vorschlag: eigenes Ausgabeverzeichnis für die Hook-Prüfung (lernapps/apps#534).
 - [ ] **Lesezugriff auf Schwester-Apps:** `add_repo` (nur lesen) für eine Schwester-App lehnt der Auto-Mode ab; Sessions arbeiten dann nur nach der Live-Seite. Vorschlag für `lernlandkarte-epic`: Der Orchestrator gibt Schwester-Repos vorab frei oder schickt die nötigen Auszüge (lernapps/apps#534).
 
+- [ ] **`lernapps update` ersetzt die Skill-Kopien in `.claude/skills` durch Verweise**; im Diff und im Copilot-Review sieht das aus wie das Löschen von etwa 40 Dateien. Ein Satz in der Commit-Vorlage oder im Skill `lernapps-cli` würde Prüfer beruhigen (lernapps/apps#530).
+- [ ] **Ein Doppelpunkt in einer ungequoteten `task:`-Zeile** bricht erst im Pre-Commit-Formatter ab („mapping values are not allowed“); `vp build` meldet es vorher nicht (lernapps/apps#530).
+- [ ] **Die Increment-Planvorlage nennt `increment/<NN>-<short name>`**; Epics mit Wellen nach Stufe nutzen `increment/7-8`. Die Aufgabe „git switch -c …“ passt dann nicht. Vorschlag: den Branch-Namen als Platzhalter, den `plan new` aus einem Argument füllt (lernapps/apps#530).
+
 Für lernapps/app-templates#262:
 - [ ] **Der Lesefortschrittsbalken** läuft beim Scrollen über Inhalte wie Knöpfe und Karten (lernapps/apps#533).
 - [ ] **Eine Zwei-Schritt-Auswahl** (erst Kategorie, dann Unterkategorie) wäre als eingebauter Übungstyp nützlich; lernapps/apps#532 und lernapps/apps#533 bauen sie beide selbst.
 - [ ] **`lernapps create` schreibt `package.json` neu und entfernt dabei `"lernapps": { "init": true }`** (lernapps/apps#533). AGENTS.md sagt aber: „No package.json with lernapps.init here? The app does not exist yet … run init“. Eine spätere Session würde fälschlich `init` vorschlagen. `create` sollte den Marker behalten, oder AGENTS.md prüft ein anderes Merkmal.
+- [ ] **Übungsbausteine erfahren nicht, dass „Lösung“ gezeigt wurde**: Der Pfeil eines eigenen Bausteins bleibt auf dem falsch gewählten Wort, während der Text das richtige nennt (lernapps/apps#530). Ein Ereignis oder Prop für „Lösung gezeigt“ fehlt.
+- [ ] **`language-task`: Eine Variante ist nur still richtig oder ein Fehler**; „richtig, mit Hinweis“ fehlt (etwa „auch richtig, üblich ist eundem“) (lernapps/apps#530).
 - [ ] **Der Hinweis „Achte auf die Satzzeichen: flavia, hört, junge …“** listet bei kleingeschriebener, sonst richtiger Antwort Wörter statt Satzzeichen, obwohl `punctuation: ok` gesetzt ist (lernapps/apps#534).
 - [ ] **Das App-Intro erscheint wörtlich noch einmal über der ersten Seite** („Worum geht es?“); Lernende lesen es doppelt (lernapps/apps#534).
 - [ ] **„Lösung“ einer `language-task`** zeigt die Varianten roh („(hat|haben)“) statt einer lesbaren Fassung (lernapps/apps#533).
