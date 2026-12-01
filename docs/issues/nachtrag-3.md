@@ -21,6 +21,12 @@ Für lernapps/app-templates#262:
 - [ ] **Übungsbausteine erfahren nicht, dass „Lösung“ gezeigt wurde**: Der Pfeil eines eigenen Bausteins bleibt auf dem falsch gewählten Wort, während der Text das richtige nennt (lernapps/apps#530). Ein Ereignis oder Prop für „Lösung gezeigt“ fehlt.
 - [ ] **`language-task`: Eine Variante ist nur still richtig oder ein Fehler**; „richtig, mit Hinweis“ fehlt (etwa „auch richtig, üblich ist eundem“) (lernapps/apps#530).
 - [ ] **`language-task` `check()` meldet bei einer Regel `hint` alle Klassen der Teilmenge**, auch die mit `ok`: `case: hint` + `accents: ok` ergibt bei „fur a militibus capitur“ zusätzlich „Achte auf die Akzente“ (lernapps/apps#535).
+- [ ] **`language-task` `mode: table` nennt im Feedback die Zelle samt Lösung** („Līvia [gaudet].: nicht richtig.“) und verrät so die Antwort vor „Lösung“ (lernapps/apps#535; verwandt mit dem Fund aus lernapps/apps#531 in #262).
+- [ ] **Schema: `examples` ist bei `language-task` `mode: table` nicht erlaubt**, bei den anderen Modi schon (lernapps/apps#535).
+- [ ] **Gezeigte Lösung mit einer Variante vor einem Satzzeichen** ergibt „gebaut werden .“; die Anzeige könnte Leerzeichen vor Satzzeichen entfernen (lernapps/apps#535).
+- [ ] **Eine YAML-Flow-Liste mit Komma im Satz** (`accepted: [Wenn …, wird …]`) zerfällt still in zwei Einträge; erst `examples` fällt auf. Ein Hinweis bei Einträgen, die wie Satzteile aussehen, wäre hilfreich (lernapps/apps#535).
+- [ ] **`explainer-text-load` zählt Glossen in der Aussprachezeile mit**; das steht im Zielkonflikt mit der Regel, dass jedes lateinische Wort eine Bedeutung hat (lernapps/apps#535).
+- [ ] **Der Auto-Mode lehnte das Öffnen eines PRs ab** („Undermining Oversight“), vermutlich wegen der pauschalen Aussage „alle Befunde eingearbeitet“ im PR-Text; mit genauerem Text ging es. Ein Hinweis im Skill `lernapps-github` (PR-Text nennt offen, was ungeprüft blieb) hilft (lernapps/apps#535).
 - [ ] **Der Text des Tutor-Panels** enthält einen Grammatikfehler („gibt deinen KI-Tutor mit deinem Klick …“) (lernapps/apps#537).
 - [ ] **„Latein abdecken“ im `vocabulary`-Block** deckt die Beispiel- und die Hinweisspalte nicht ab; das gesuchte Wort bleibt dort sichtbar (lernapps/apps#537).
 - [ ] **Der Hinweis „Achte auf die Satzzeichen: flavia, hört, junge …“** listet bei kleingeschriebener, sonst richtiger Antwort Wörter statt Satzzeichen, obwohl `punctuation: ok` gesetzt ist (lernapps/apps#534).
