@@ -14,8 +14,13 @@ Für lernapps/tooling#357:
 - [ ] **Ein Doppelpunkt in einer ungequoteten `task:`-Zeile** bricht erst im Pre-Commit-Formatter ab („mapping values are not allowed“); `vp build` meldet es vorher nicht (lernapps/apps#530).
 - [ ] **Die Increment-Planvorlage nennt `increment/<NN>-<short name>`**; Epics mit Wellen nach Stufe nutzen `increment/7-8`. Die Aufgabe „git switch -c …“ passt dann nicht. Vorschlag: den Branch-Namen als Platzhalter, den `plan new` aus einem Argument füllt (lernapps/apps#530).
 
+- [ ] **README der Exercise-Komponenten:** `unanswered` heißt dort „the message“; der Build verlangt aber `export function unanswered(props, lang)`, eine Konstante schlägt fehl (lernapps/apps#537).
+- [ ] **`lernapps screenshots --desktop`:** Bei 1280 px zeigt der Explainer Abschnitte als Tabs; der Screenshot zeigt nur den ersten Tab, Figuren späterer Abschnitte fehlen (lernapps/apps#537).
+- [ ] **`explainer-unused-data`** lässt den Build scheitern, wenn eine Datendatei schon liegt, aber erst auf einer späteren Seite benutzt wird; beim seitenweisen Bauen wäre ein Hinweis statt eines Fehlers angenehmer (lernapps/apps#537, verwandt mit lernapps/apps#542 in #357).
+
 Für lernapps/app-templates#262:
 - [ ] **Der Lesefortschrittsbalken** läuft beim Scrollen über Inhalte wie Knöpfe und Karten (lernapps/apps#533).
+- [ ] **Übungstyp „Grenzen setzen“** (Grenzen zwischen Wörtern oder Sätzen, mit Pflicht-, verbotenen und optionalen Lücken und „mindestens n“) wäre als eingebauter Typ nützlich: Vorlesen, Kola, Gliederung (lernapps/apps#537 baut ihn selbst).
 - [ ] **Eine Zwei-Schritt-Auswahl** (erst Kategorie, dann Unterkategorie) wäre als eingebauter Übungstyp nützlich; lernapps/apps#532 und lernapps/apps#533 bauen sie beide selbst.
 - [ ] **`lernapps create` schreibt `package.json` neu und entfernt dabei `"lernapps": { "init": true }`** (lernapps/apps#533). AGENTS.md sagt aber: „No package.json with lernapps.init here? The app does not exist yet … run init“. Eine spätere Session würde fälschlich `init` vorschlagen. `create` sollte den Marker behalten, oder AGENTS.md prüft ein anderes Merkmal.
 - [ ] **Übungsbausteine erfahren nicht, dass „Lösung“ gezeigt wurde**: Der Pfeil eines eigenen Bausteins bleibt auf dem falsch gewählten Wort, während der Text das richtige nennt (lernapps/apps#530). Ein Ereignis oder Prop für „Lösung gezeigt“ fehlt.
