@@ -198,6 +198,13 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 85. In Anreden steht der Vokativ (Tite!), oder die angeredete Person hat einen Namen auf -a.
 86. Während ein Prüfer läuft, wird das Build nicht getauscht. Korrekturen werden erst nach seinem Bericht committet.
 
+2026-12-01, aus #533 (erste Version):
+
+87. Nach quaerere, parāre, emere oder facere steht in Genitiv-Aufgaben keine Form auf -ae/-ī, weil sie auch Dativ des Vorteils sein kann.
+88. Zwei Nomen auf -ae oder auf -ēs nebeneinander ergeben zwei Lesarten. Ein Prädikat im Singular oder ein eindeutiger Akkusativ macht den Satz eindeutig.
+89. Der Satz „-ae/-ī kann …“ nennt immer die Deklination dazu.
+90. Rückmeldungen nennen Verben in der Form des Wortblocks, nicht im Infinitiv.
+
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
 - Zuordnung und Reihenfolge melden nur „n von m richtig“ (#528).
