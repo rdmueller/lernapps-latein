@@ -5,10 +5,14 @@ Für lernapps/tooling#357:
 - [ ] **`language-tasks.md`** sagt nicht, dass verschachtelte Varianten `(a|(b|c))` verboten sind; erst der Build meldet es (lernapps/apps#533).
 - [ ] **Die Konvention „Abschnitt `woerter` + vocabulary-Überschrift ‚Wörter für die Übungen‘“** ergibt dieselbe Überschrift zweimal hintereinander (lernapps/apps#533).
 - [ ] **Ein Grund mit „: “ in `lernapps plan skip "<Grund>"`** ergibt eine Zeile, die der eigene Pre-Commit-Check `plan-file` als „reworded or removed“ ablehnt; ohne Doppelpunkt geht es (lernapps/apps#533). Verwandt mit dem Fund zu „ Creator:“ (lernapps/apps#528).
-- [ ] **`accepted` in `language-task` write expandiert keine Varianten `(a|b)`** (lernapps/apps#534). Richtige Übersetzungen wurden abgelehnt, bis alle Varianten ausgeschrieben waren. Entweder expandieren wie bei `answer`, oder Skill und Build sagen es.
+- [ ] **`accepted` in `language-task` write expandiert keine Varianten `(a|b)`** (lernapps/apps#534, lernapps/apps#533). Ein Eintrag mit Klammern gilt still als wörtlicher Text. Richtige Übersetzungen wurden abgelehnt, bis alle Varianten ausgeschrieben waren. Entweder expandieren wie bei `answer`, oder Skill und Build sagen es.
 
 Für lernapps/app-templates#262:
 - [ ] **Der Lesefortschrittsbalken** läuft beim Scrollen über Inhalte wie Knöpfe und Karten (lernapps/apps#533).
 - [ ] **Eine Zwei-Schritt-Auswahl** (erst Kategorie, dann Unterkategorie) wäre als eingebauter Übungstyp nützlich; lernapps/apps#532 und lernapps/apps#533 bauen sie beide selbst.
 - [ ] **`lernapps create` schreibt `package.json` neu und entfernt dabei `"lernapps": { "init": true }`** (lernapps/apps#533). AGENTS.md sagt aber: „No package.json with lernapps.init here? The app does not exist yet … run init“. Eine spätere Session würde fälschlich `init` vorschlagen. `create` sollte den Marker behalten, oder AGENTS.md prüft ein anderes Merkmal.
+- [ ] **„Lösung“ einer `language-task`** zeigt die Varianten roh („(hat|haben)“) statt einer lesbaren Fassung (lernapps/apps#533).
+- [ ] **Die Selbsteinschätzung** zieht bei einem Übungsbaustein jede Aufgabe des Blocks, auch die früherer Kapitel; man kann nicht nur die Aufgaben der eigenen Kompetenz wählen (lernapps/apps#533).
+- [ ] **Ein interner Link auf `/einschaetzung/`** bzw. `/<kapitel>/einschaetzung/` scheitert am Link-Check; eine Seite kann nicht auf die Selbsteinschätzung verlinken (lernapps/apps#533).
+- [ ] **Bestätigt: Die Auswahl des KI-Tutors** (`explainer-tutor-select`) ist bei 360 px 373 px breit und rechts angeschnitten (lernapps/apps#533; in #262 als „vermutlich“ gemeldet).
 - [ ] **`lernapps-content-questions/SKILL.md`** sagt „Never no link: the schema requires one“. Das widerspricht „links is optional“ in derselben Datei und in `question-types.md` (lernapps/apps#533, gefunden von Copilot-Review).
