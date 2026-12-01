@@ -204,6 +204,11 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 88. Zwei Nomen auf -ae oder auf -ēs nebeneinander ergeben zwei Lesarten. Ein Prädikat im Singular oder ein eindeutiger Akkusativ macht den Satz eindeutig.
 89. Der Satz „-ae/-ī kann …“ nennt immer die Deklination dazu.
 90. Rückmeldungen nennen Verben in der Form des Wortblocks, nicht im Infinitiv.
+91. Kein Übungssatz, in dem der Sinn gegen die Regel der Seite spricht (etwa hic/ille mit Adjektiven, die zum falschen Nomen passen). Der Sinn stützt die Regel oder ist neutral (#530).
+92. Bei Zeige- und Nähewörtern steht immer dabei, wer spricht und zu wem (#530).
+93. Eine Besonderheit, die nicht für alle Formen gilt, nennt die Ausnahme (hic: huius, huic, nicht -īus/-ī) (#530).
+94. Kartennamen und Fachbegriffe bleiben im Stil des ersten Kapitels; ein lateinischer Fachbegriff steht einmal im Text mit Erklärung, nicht im Namen (#533).
+95. Keine neuen Bildwörter, wo eine Schwester-App schon eins hat (Kern, Baustein, andocken aus #532); ein Fachwort nur, wenn eine Quelle es belegt (#534).
 
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
