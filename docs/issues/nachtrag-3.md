@@ -7,10 +7,15 @@ Für lernapps/tooling#357:
 - [ ] **Ein Grund mit „: “ in `lernapps plan skip "<Grund>"`** ergibt eine Zeile, die der eigene Pre-Commit-Check `plan-file` als „reworded or removed“ ablehnt; ohne Doppelpunkt geht es (lernapps/apps#533). Verwandt mit dem Fund zu „ Creator:“ (lernapps/apps#528).
 - [ ] **`accepted` in `language-task` write expandiert keine Varianten `(a|b)`** (lernapps/apps#534, lernapps/apps#533). Ein Eintrag mit Klammern gilt still als wörtlicher Text. Richtige Übersetzungen wurden abgelehnt, bis alle Varianten ausgeschrieben waren. Entweder expandieren wie bei `answer`, oder Skill und Build sagen es.
 
+- [ ] **Der Pre-Commit-Hook baut `dist/` neu** und tauscht so das Build unter einem laufenden Prüfer (Playwright) aus. Vorschlag: eigenes Ausgabeverzeichnis für die Hook-Prüfung (lernapps/apps#534).
+- [ ] **Lesezugriff auf Schwester-Apps:** `add_repo` (nur lesen) für eine Schwester-App lehnt der Auto-Mode ab; Sessions arbeiten dann nur nach der Live-Seite. Vorschlag für `lernlandkarte-epic`: Der Orchestrator gibt Schwester-Repos vorab frei oder schickt die nötigen Auszüge (lernapps/apps#534).
+
 Für lernapps/app-templates#262:
 - [ ] **Der Lesefortschrittsbalken** läuft beim Scrollen über Inhalte wie Knöpfe und Karten (lernapps/apps#533).
 - [ ] **Eine Zwei-Schritt-Auswahl** (erst Kategorie, dann Unterkategorie) wäre als eingebauter Übungstyp nützlich; lernapps/apps#532 und lernapps/apps#533 bauen sie beide selbst.
 - [ ] **`lernapps create` schreibt `package.json` neu und entfernt dabei `"lernapps": { "init": true }`** (lernapps/apps#533). AGENTS.md sagt aber: „No package.json with lernapps.init here? The app does not exist yet … run init“. Eine spätere Session würde fälschlich `init` vorschlagen. `create` sollte den Marker behalten, oder AGENTS.md prüft ein anderes Merkmal.
+- [ ] **Der Hinweis „Achte auf die Satzzeichen: flavia, hört, junge …“** listet bei kleingeschriebener, sonst richtiger Antwort Wörter statt Satzzeichen, obwohl `punctuation: ok` gesetzt ist (lernapps/apps#534).
+- [ ] **Das App-Intro erscheint wörtlich noch einmal über der ersten Seite** („Worum geht es?“); Lernende lesen es doppelt (lernapps/apps#534).
 - [ ] **„Lösung“ einer `language-task`** zeigt die Varianten roh („(hat|haben)“) statt einer lesbaren Fassung (lernapps/apps#533).
 - [ ] **Die Selbsteinschätzung** zieht bei einem Übungsbaustein jede Aufgabe des Blocks, auch die früherer Kapitel; man kann nicht nur die Aufgaben der eigenen Kompetenz wählen (lernapps/apps#533).
 - [ ] **Ein interner Link auf `/einschaetzung/`** bzw. `/<kapitel>/einschaetzung/` scheitert am Link-Check; eine Seite kann nicht auf die Selbsteinschätzung verlinken (lernapps/apps#533).
