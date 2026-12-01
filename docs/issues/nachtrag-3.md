@@ -5,6 +5,7 @@ Für lernapps/tooling#357:
 - [ ] **`language-tasks.md`** sagt nicht, dass verschachtelte Varianten `(a|(b|c))` verboten sind; erst der Build meldet es (lernapps/apps#533).
 - [ ] **Die Konvention „Abschnitt `woerter` + vocabulary-Überschrift ‚Wörter für die Übungen‘“** ergibt dieselbe Überschrift zweimal hintereinander (lernapps/apps#533).
 - [ ] **Ein Grund mit „: “ in `lernapps plan skip "<Grund>"`** ergibt eine Zeile, die der eigene Pre-Commit-Check `plan-file` als „reworded or removed“ ablehnt; ohne Doppelpunkt geht es (lernapps/apps#533). Verwandt mit dem Fund zu „ Creator:“ (lernapps/apps#528).
+- [ ] **`accepted` in `language-task` write expandiert keine Varianten `(a|b)`** (lernapps/apps#534). Richtige Übersetzungen wurden abgelehnt, bis alle Varianten ausgeschrieben waren. Entweder expandieren wie bei `answer`, oder Skill und Build sagen es.
 
 Für lernapps/app-templates#262:
 - [ ] **Der Lesefortschrittsbalken** läuft beim Scrollen über Inhalte wie Knöpfe und Karten (lernapps/apps#533).
