@@ -4,6 +4,7 @@ Für lernapps/tooling#357:
 - [ ] **`lernapps plan done` hat kein Undo**: Ein versehentlich abgehakter Task bleibt abgehakt; `plan undo` oder `plan reopen` fehlt (lernapps/apps#533).
 - [ ] **`language-tasks.md`** sagt nicht, dass verschachtelte Varianten `(a|(b|c))` verboten sind; erst der Build meldet es (lernapps/apps#533).
 - [ ] **Die Konvention „Abschnitt `woerter` + vocabulary-Überschrift ‚Wörter für die Übungen‘“** ergibt dieselbe Überschrift zweimal hintereinander (lernapps/apps#533).
+- [ ] **Ein Grund mit „: “ in `lernapps plan skip "<Grund>"`** ergibt eine Zeile, die der eigene Pre-Commit-Check `plan-file` als „reworded or removed“ ablehnt; ohne Doppelpunkt geht es (lernapps/apps#533). Verwandt mit dem Fund zu „ Creator:“ (lernapps/apps#528).
 
 Für lernapps/app-templates#262:
 - [ ] **Der Lesefortschrittsbalken** läuft beim Scrollen über Inhalte wie Knöpfe und Karten (lernapps/apps#533).
