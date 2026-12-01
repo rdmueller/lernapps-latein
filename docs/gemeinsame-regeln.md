@@ -248,6 +248,6 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 - `vokabeln-lernen` nennt Genitiv, Genus und Stammformen als Lernangaben, hat aber keine `requires` aus der Formenlehre.
 - Passiv (`passiv-praesensstamm`, `passiv-perfektstamm`) und Konjunktiv stehen in 9-10, `ablativus-absolutus` aber in 7-8. Der Ablativus absolutus mit PPP setzt passivische Bedeutung voraus.
 
-## Offene Punkte für den Menschen
+## Entscheidungen des Menschen
 
-- Aussprache von v: Alle Apps schreiben „v wie (deutsches) w“. Die Römer sprachen v vermutlich wie englisches w [w]. Vorschlag für ein späteres Inkrement von #528 (Seite Aussprache): ein Satz dazu, die anderen Apps bleiben bei der Schulkonvention (#537, Fachprüfer).
+- Entschieden (Mensch, 01.12.2026): Alle Apps bleiben bei der Schulregel „v wie (deutsches) w“. Nur #528 (Seite Aussprache) nennt in einem Satz die vermutlich antike Aussprache wie englisches w (eigener PR `fix/aussprache-v`).
