@@ -209,6 +209,7 @@ Die Schichten ergeben sich aus `check.mjs --relations` (siehe `zuschnitt-check.m
 93. Eine Besonderheit, die nicht für alle Formen gilt, nennt die Ausnahme (hic: huius, huic, nicht -īus/-ī) (#530).
 94. Kartennamen und Fachbegriffe bleiben im Stil des ersten Kapitels; ein lateinischer Fachbegriff steht einmal im Text mit Erklärung, nicht im Namen (#533).
 95. Keine neuen Bildwörter, wo eine Schwester-App schon eins hat (Kern, Baustein, andocken aus #532); ein Fachwort nur, wenn eine Quelle es belegt (#534).
+96. Aufgaben der Selbsteinschätzung müssen ohne Wortblock, Glossen und Textübersetzung ihrer Seite lösbar sein; die Selbsteinschätzung zeigt die Übung allein (#537, Copilot).
 
 ## Funde an Tooling und Laufzeit (erfasst in lernapps/tooling#357 und lernapps/app-templates#262; neue Funde dort nachtragen)
 
