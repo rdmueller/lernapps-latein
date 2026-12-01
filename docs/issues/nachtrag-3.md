@@ -20,6 +20,8 @@ Für lernapps/app-templates#262:
 - [ ] **`lernapps create` schreibt `package.json` neu und entfernt dabei `"lernapps": { "init": true }`** (lernapps/apps#533). AGENTS.md sagt aber: „No package.json with lernapps.init here? The app does not exist yet … run init“. Eine spätere Session würde fälschlich `init` vorschlagen. `create` sollte den Marker behalten, oder AGENTS.md prüft ein anderes Merkmal.
 - [ ] **Übungsbausteine erfahren nicht, dass „Lösung“ gezeigt wurde**: Der Pfeil eines eigenen Bausteins bleibt auf dem falsch gewählten Wort, während der Text das richtige nennt (lernapps/apps#530). Ein Ereignis oder Prop für „Lösung gezeigt“ fehlt.
 - [ ] **`language-task`: Eine Variante ist nur still richtig oder ein Fehler**; „richtig, mit Hinweis“ fehlt (etwa „auch richtig, üblich ist eundem“) (lernapps/apps#530).
+- [ ] **Der Text des Tutor-Panels** enthält einen Grammatikfehler („gibt deinen KI-Tutor mit deinem Klick …“) (lernapps/apps#537).
+- [ ] **„Latein abdecken“ im `vocabulary`-Block** deckt die Beispiel- und die Hinweisspalte nicht ab; das gesuchte Wort bleibt dort sichtbar (lernapps/apps#537).
 - [ ] **Der Hinweis „Achte auf die Satzzeichen: flavia, hört, junge …“** listet bei kleingeschriebener, sonst richtiger Antwort Wörter statt Satzzeichen, obwohl `punctuation: ok` gesetzt ist (lernapps/apps#534).
 - [ ] **Das App-Intro erscheint wörtlich noch einmal über der ersten Seite** („Worum geht es?“); Lernende lesen es doppelt (lernapps/apps#534).
 - [ ] **„Lösung“ einer `language-task`** zeigt die Varianten roh („(hat|haben)“) statt einer lesbaren Fassung (lernapps/apps#533).
